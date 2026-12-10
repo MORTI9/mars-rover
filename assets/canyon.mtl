@@ -1,0 +1,44 @@
+newmtl trackA
+Kd 0.76078 0.49412 0.32157
+
+newmtl trackB
+Kd 0.73725 0.46667 0.30588
+
+newmtl trackC
+Kd 0.78431 0.51373 0.34118
+
+newmtl rut
+Kd 0.63137 0.38431 0.26667
+
+newmtl sandA
+Kd 0.67843 0.40784 0.28235
+
+newmtl sandB
+Kd 0.69412 0.42745 0.29412
+
+newmtl sandC
+Kd 0.71765 0.44314 0.31373
+
+newmtl sandD
+Kd 0.64706 0.38431 0.27451
+
+newmtl pale
+Kd 0.89804 0.60784 0.4
+
+newmtl clay
+Kd 0.77255 0.44314 0.28627
+
+newmtl rust
+Kd 0.63137 0.30588 0.21961
+
+newmtl plum
+Kd 0.49412 0.2549 0.21961
+
+newmtl basalt
+Kd 0.38039 0.25882 0.23922
+
+newmtl boulder
+Kd 0.58039 0.32157 0.22353
+
+newmtl dune
+Kd 0.78824 0.49412 0.32941
